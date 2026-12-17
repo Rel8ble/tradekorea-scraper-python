@@ -23,7 +23,7 @@ def fetch(args):
         "maxResultsPerSearch": args.max,
         "onlyWithPrice": True,
     })
-    return list(client.dataset(run["defaultDatasetId"]).iterate_items())
+    return list(client.dataset(run.default_dataset_id).iterate_items())
 
 
 def main():

@@ -29,7 +29,7 @@ run = client.actor("rel8ble/tradekorea-scraper").call(run_input={
     "maxResultsPerSearch": 30,
     "onlyWithPrice": True,
 })
-for offer in client.dataset(run["defaultDatasetId"]).iterate_items():
+for offer in client.dataset(run.default_dataset_id).iterate_items():
     print(offer["supplierName"], offer.get("priceText"), offer.get("moqText"))
 ```
 
